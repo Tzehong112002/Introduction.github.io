@@ -1,997 +1,125 @@
-﻿<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tze Hong - Personal Portfolio</title>
-
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/Image_Personal/Project/TzehongLogo.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tan Tze Hong — software engineering portfolio focused on C#/.NET, web APIs, industrial automation, system integration and machine vision.">
+  <meta name="theme-color" content="#0b192f">
+  <meta property="og:title" content="Tan Tze Hong | Software Engineer">
+  <meta property="og:description" content="C#/.NET, automation software, systems integration and machine vision. Explore my experience and selected projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tzehong.devs.li/">
+  <title>Tan Tze Hong — Software Engineer</title>
+  <link rel="icon" href="assets/Image_Personal/Project/TzehongLogo.ico">
+  <link rel="canonical" href="https://tzehong.devs.li/">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <script src="assets/js/portfolio.js" defer></script>
 </head>
-
 <body>
-
-  <!--
-    - #MAIN
-  -->
-
-  <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/Image_Personal/ProfilePicture.png" alt="Tan Tze Hong" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Tan Tze Hong">Tan Tze Hong</h1>
-
-          <p class="title">Bachelor of Software Engineering (Honours)</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more" >
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:tzehong112002@gmail.com" class="contact-link">tzehong112002@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+6016782171" class="contact-link">+(60) 167822171</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="1982-06-23">Jan 11, 2002</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Penang , Malaysia</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://github.com/Tzehong112002" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/tan-tze-hong-4328b3250/" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.reddit.com/user/TTH-112002/" class="social-link">
-              <ion-icon name="logo-reddit"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.instagram.com/tth0iill_?igsh=MWJ1enBldmUzdmNzNA%3D%3D&utm_source=qr" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-          
-        </ul>
-
-        <div class="socialSeparator"></div>
-
-        <div class="button-container-experience">
-          <button class="form-btn " id="resume-download-btn" >
-            <ion-icon name="document"></ion-icon>
-            <span>Get resume</span>
-          </button>
-        </div>
-
-        <div class="socialSeparator"></div>
-
-        
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Other</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Tan Tze Hong, home"><span class="monogram">TH</span><span>Tan Tze Hong</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+        <a href="resume.html" class="nav-resume">Resume <span aria-hidden="true">↗</span></a>
       </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p style="text-align: justify;">
-            As a <strong>dedicated</strong> student pursuing a Bachelor of Software Engineering (Honours) at Tunku Abdul Rahman University of Management and Technology,
-            I am deeply passionate about the world of technology and its endless possibilities. With a <strong>strong</strong> foundation in programming languages and 
-            software development methodologies, I thrive in the dynamic and fast-paced environment of software engineering. My academic journey has equipped 
-            me with a diverse skill set, including proficiency in <strong>Java</strong>, <strong>Python</strong>, and <strong>C++</strong>, along with a keen understanding of database management and software design principles.
-          </p>
-        
-          <p style="text-align: justify;">
-            Beyond my academic pursuits, I actively engage in extracurricular activities and projects, constantly seeking opportunities to expand my knowledge 
-            and contribute to the field. I am excited to leverage my education and experiences to drive innovation and make meaningful contributions to the 
-            ever-evolving landscape of software engineering.
-          </p>   
-        </section>
-
-
-        <!--
-          - Hobby
-        -->
-
-        <section class="Hobby">
-
-          <h3 class="h3 Hobby-title">Hobby</h3>
-
-          <ul class="Hobby-list">
-
-           
-            <li class="Hobby-item">
-
-              <div class="Hobby-icon-box">
-                <img src="./assets/Image_Personal/Hobby/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="Hobby-content-box">
-                <h4 class="h4 service-item-title">Programming</h4>
-
-                <p class="Hobby-item-text">
-                  Skilled in multiple programming languages including Python, R language, .NET Core, VB.NET, and more. Passionate about problem-solving and continually improving coding skills to develop efficient and innovative solutions.
-                </p>
-                
-              </div>
-
-            </li>
-
-            <li class="Hobby-item">
-
-              <div class="Hobby-icon-box">
-                <img src="./assets/Image_Personal/Hobby/Music.png"
-                alt="design icon" width="40">
-              </div>
-
-              <div class="Hobby-content-box">
-                <h4 class="h4 service-item-title">Music</h4>
-
-                <p class="Hobby-item-text">
-                  Enjoy playing guitar and regularly attend music festivals to explore diverse genres and draw inspiration for creative endeavors.
-                </p>
-              </div>
-
-            </li>
-       
-            <li class="Hobby-item">
-
-              <div class="Hobby-icon-box">
-                <img src="./assets/Image_Personal/Hobby/icon-photo.svg" alt="camera icon" width="40">
-              </div>
-
-              <div class="Hobby-content-box">
-                <h4 class="h4 Hobby-item-title">Photography</h4>
-
-                <p class="Hobby-item-text">
-                  Enthusiastic photographer capturing moments from travels around the world, utilizing both professional equipment and smartphone technology to document experiences and perspectives.
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-       
-
-
-       
-
-
-
-
-
-        <!--
-          - Certificate
-        -->
-
-        <section class="Certificate">
-
-          <h3 class="h3 Certificate-title">Certificate</h3>
-
-          <ul class="Certificate-list has-scrollbar">
-
-            <li class="Certificate-item">
-              <a href="#">
-                <img src="./assets/Image_Personal/Certificate/Soft Skills Competency Certificate.png" alt="Soft Skills Competency Certificate">
-              </a>
-              <p>Soft Skills Competency Certificate</p>
-            </li>
-
-            <li class="Certificate-item">
-              <a href="#">
-                <img src="./assets/Image_Personal/Certificate/Diploma In Information Technology Certificate.png" alt="Diploma in Information Technology Certificate">
-              </a>
-              <p>Diploma in Information Technology Certificate</p>
-            </li>
-
-            <li class="Certificate-item">
-              <a href="#">
-                <img src="./assets/Image_Personal/Certificate/Soft Skill Certificate.png" alt="Soft Skills Certificate">
-              </a>
-              <p>Soft Skills Certificate</p>
-            </li>
-
-            <li class="Certificate-item">
-              <a href="#">
-                <img src="./assets/Image_Personal/Certificate/MUET Certificate.png" alt="Malaysian University English Test (MUET) Certificate">
-              </a>
-              <p>Malaysian University English Test (MUET) Certificate</p>
-            </li>
-
-            <li class="Certificate-item">
-              <a href="#">
-                <img src="./assets/Image_Personal/Certificate/SPM Certificate.png" alt="Sijil Pelajaran Malaysia (SPM) Certificate">
-              </a>
-              <p>Sijil Pelajaran Malaysia (SPM) Certificate</p>
-            </li>
-
-            <li class="Certificate-item">
-              <a href="#">
-                <img src="./assets/Image_Personal/Certificate/LCCI Certificate.png" alt="London Chamber of Commerce and Industry (LCCI) Certificate">
-              </a>
-              <p>London Chamber of Commerce and Industry (LCCI) Certificate</p>
-            </li>
-
-            <li class="Certificate-item">
-              <a href="#">
-                <img src="./assets/Image_Personal/Certificate/Education Ordinary Level Certificate.png" alt="Ordinary Level Certificate">
-              </a>
-              <p>Ordinary Level Certificate</p>
-            </li>
-
-          </ul>
-
-        </section>
-
-         <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-             
-          </section>
-
-        </div>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title"> Tunku Abdul Rahman University of Management and Technology</h4>
-              <span><b> Bachelor of Computer Science (Honours) in Software Engineering<b></span>
-              <span> Jul 2022 - Jul 2024</span>
-
-              <p class="timeline-text" >
-                In pursuing my Bachelor of Software Engineering, I have gained invaluable knowledge and skills that have shaped my understanding of the field. Throughout this rigorous academic program, I have learned about various programming languages, software development methodologies, system analysis, and design principles. In addition, my coursework has equipped me with insights into project management, quality assurance, cybersecurity, and artificial intelligence. This comprehensive education has not only provided me with a strong foundation in theoretical concepts but also allowed me to apply these principles in real-world projects, honing my problem-solving skills and creativity. The blend of theoretical knowledge and practical experience has prepared me to contribute effectively in the fast-paced and ever-evolving world of software engineering.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title"> Tunku Abdul Rahman University of Management and Technology</h4>
-              <span><b> Diploma in Information Technology<b></span>
-              
-              <span>Jun 2020 - Jun 2022</span>
-
-              <p class="timeline-text" >
-                Through the Diploma in Information Technology, I have acquired a comprehensive skill set that includes proficiency in various programming languages like Java, Python, and C++. The program's emphasis on hands-on projects has strengthened my problem-solving abilities and enhanced my understanding of algorithm design and data structures. I have also gained valuable insights into database management, networking principles, and system administration, empowering me to create and maintain intricate IT infrastructures. My exposure to emerging technologies like artificial intelligence and machine learning has sparked a passion for innovation, and I am now well-equipped to pursue diverse career opportunities within the ever-evolving technology sector.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">SMK Jalan Damai</h4>
-
-              <span>Jan 2015 - Nov 2019</span>
-
-              <p class="timeline-text" >
-                During my years in secondary school, preparing for the Sijil Pelajaran Malaysia (SPM) has been a significant and transformative journey. This examination is not merely a test of knowledge but an experience that shapes character, builds resilience, and opens doors to future possibilities.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Software Engineer Intern</h4>
-              <span><b> Greatech Integration (M) Sdn. Bhd. · Full Time<b></span>
-              <span>Aug 2024 - Present</span>
-
-              <p class="timeline-text">
-                I have acquired practical knowledge in <b>PLC programming</b> and its applications, with a focus on <b>Siemens systems</b>. I successfully completed a <b>company-led training</b> program covering both <b>Allen-Bradley (AB)</b> and <b>Siemens PLC</b> platforms. As part of a hands-on project, I executed an <b>industrial automation</b> task using <b>Siemens controllers</b>. To enhance operational efficiency, I developed a <b>PC-based application</b> using <b>C#</b>. Additionally, I gained expertise in <b>Windows Presentation Foundation (WPF)</b> to create <b>user-friendly desktop applications</b>.
-
-              </p>
-
-            </li>
-      <!-- 
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Software Engineer Intern</h4>
-              <span><b> Hotayi Electronic · Internship<b></span>
-              <span>Feb 2024 - Aug 2024 </span>
-
-              <p class="timeline-text">
-                During my internship, I gained proficiency in utilizing VB.NET for software development and Microsoft SQL Server for database management. In VB.NET, I focused on creating robust applications, leveraging the language's versatility and functionality to meet project requirements efficiently. Additionally, my experience with Microsoft SQL Server involved tasks such as database design, query optimization, and data manipulation to ensure smooth and reliable data operations within applications. I also learned essential Git functions for version control, enabling me to collaborate effectively on projects by managing code changes and facilitating seamless updates. This comprehensive experience equipped me with practical skills in development, database management, and version control, enhancing my ability to contribute effectively to project teams.
-              </p>
-
-            </li>
-      -->
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Machine Programmer</h4>
-              <span><b> ECA Advanced Solutions Sdn Bhd <b></span>
-              <span>May 2022 - Jul 2022 </span>
-
-              <p class="timeline-text">
-                Throughout my journey in my job as a Machine Programmer, I have dedicated myself to expanding my expertise and honing my skills in various programming languages. Among them, I have immersed myself in the world of C#, a versatile and robust programming language developed by Microsoft. Through countless hours of learning and hands-on experience, I have become proficient in harnessing the power of C# to create innovative and efficient solutions. This knowledge has not only empowered me to design and program complex applications but also equipped me to communicate effectively with machines, guiding them to execute specific tasks with precision and accuracy. My passion for continuous learning drives me to explore new technologies and stay at the forefront of the ever-evolving world of machine programming. I am committed to applying my C# expertise and pushing the boundaries of what can be achieved in this dynamic field, contributing to the advancement of automation and technology in our modern world.
-              </p>
-
-            </li>
-
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">PLC Programmer Intern</h4>
-              <span><b> ATEC TECHNOLOGY SDN BHD · Internship<b></span>
-              <span>Oct 2021 - Jan 2022</span>
-
-              <p class="timeline-text">
-                As a PLC programmer with excellent communication skills and a solid understanding of PLC languages, I am well-equipped to excel in the field of industrial automation and control. Having honed my abilities through hands-on experience and continuous practice, I am confident in my capacity to tackle complex projects and provide innovative solutions. I am eager to stay updated with industry trends, exploring advanced PLC concepts, and engaging in open-source projects to further enhance my knowledge. With a passion for problem-solving and a commitment to staying at the forefront of automation technologies, I am excited to contribute my expertise to the automation industry and continue learning and growing in my career.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">HTML, CSS, JavaScript , VB.NET, ASP.NET </h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Phyton , PHP , C# , MySQL ,C programming</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Kotlin , Flutter</h5>
-                <data value="65">65%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 65%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Node.js , Firebase</h5>
-                <data value="50">50%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
-            
-
-        </section>
-
-        
-        <div class="button-container-experience">
-          <a href="./assets/Image_Personal/Resume/Resume_2025.pdf" download="Tan_Tze_Hong_Resume_2025.pdf" class="form-btn">
-              <ion-icon name="document"></ion-icon>
-              <span>Get resume</span>
-          </a>
-      </div>
-      
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>web development</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Mobile Applications</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Data Science</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>FYP</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>web development</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Mobile Applications</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Data Science</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>FYP</button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://github.com/Tzehong112002/AssFundraisingSystem">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/Image_Personal/Project/Website.png" alt="Fundraising Website" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Fundraising Website</h3>
-
-                <p class="project-category">Web development</p>
-         
-                <div class="skills-container">
-                  <span class="skill skill-html"></span>
-                  <span class="skill skill-css"></span>
-                  <span class="skill skill-js"></span>
-                  <span class="skill skill-ASPNET"></span>
-                  <span class="skill skill-C"></span>
-                  <!-- <span class="skill skill-react"></span> -->
-                </div>
-              </a>
-
-              
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://github.com/Tzehong112002/introduction.github.io">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/Image_Personal/Project/PersonalWebsite.png" alt="PersonalWebsite" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Personal Portfolio Website</h3>
-
-                <p class="project-category">Web development</p>
-                <div class="skills-container">
-                  <span class="skill skill-html"></span>
-                  <span class="skill skill-css"></span>
-                  <span class="skill skill-js"></span>
-                </div>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Mobile Applications">
-              <a href="https://github.com/Tzehong112002/MobileAssFundraisingApp">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/Image_Personal/Project/MobileApp.png" alt="Fundraising Mobile Applications" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Fundraising Applications</h3>
-
-                <p class="project-category">Applications</p>
-
-                <div class="skills-container">
-                  <span class="skill skill-Kotlin"></span>
-                  <span class="skill skill-Java"></span>
-                  <span class="skill skill-Firebase"></span>
-                </div>
-
-              </a>
-            </li>
-            
-
-            <li class="project-item  active" data-filter-item data-category="FYP">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/Image_Personal/Project/FinalYearProject.png" alt="FinalYearProject" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Lane Detection And Tracking System</h3>
-
-                <p class="project-category">Final Year Project</p>
-                
-
-              </a>
-
-              <div class="skills-container">
-                <span class="skill skill-Phyton"></span>
-                <span class="skill skill-MachineLeaning"></span>
-                <span class="skill skill-API"></span>
-              </div>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Data Science">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/Image_Personal/Project/Ds_NLP.png" alt="Natural Language Processing (NLP) on Disneyland reviews" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Natural Language Processing (NLP) on Disneyland reviews</h3>
-
-                <p class="project-category">Data Science</p>
-
-              </a>
-              <div class="skills-container">
-                <span class="skill skill-Phyton"></span>            
-              </div>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Data Science">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/Image_Personal/Project/Ds_AirQuality.png" alt="Air Quality Prediction" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Air Quality Prediction</h3>
-
-                <p class="project-category">Data Science</p>
-
-                <div class="skills-container">
-                  <span class="skill skill-Phyton"></span>            
-                </div>
-              </a>
-            </li>
-          
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #Other
-      -->
-
-      <article class="Other" data-page="Other">
-
-        <header>
-          <h2 class="h2 article-title">Other</h2>
-        </header>
-
-        <section class="Other-posts">
-
-          <ul class="Other-posts-list">
-
-            <li class="Other-post-item">
-              <a href="#">
-
-                <figure class="Other-banner-box">
-                  <img src="./assets/Image_Personal/Other/Ldds_TheLight.jpg" alt="LDDS The Lights" loading="lazy">
-                </figure>
-
-                <div class="Other-content">
-
-                  <div class="Other-meta">
-                    <p class="Other-category">Event organizational</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Nov, 2022</time>
-                  </div>
-
-                  <h3 class="h3 Other-item-title">LDDS The Lights</h3>
-                  <p class="role">Role: Committee - Logistics Department</p>
-
-                  <p class="Other-text">
-                    As a dedicated committee member of "LDDS The Lights" dance competition, I enthusiastically contributed to the event's success. Throughout my involvement, I gained invaluable insights into event management, team coordination, and the intricacies of organizing large-scale competitions. From overseeing logistics to ensuring seamless communication among participants and judges, I learned the importance of attention to detail and effective collaboration. My experience with "LDDS The Lights" not only honed my organizational skills but also deepened my passion for creating memorable experiences through events.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="Other-post-item">
-              <a href="#">
-
-                <figure class="Other-banner-box">
-                  <img src="./assets/Image_Personal/Other/TARUMT.jpg" alt="TARUMT x FYP Day x IdeaPesta 2023" loading="lazy">
-                </figure>
-
-                <div class="Other-content">
-
-                  <div class="Other-meta">
-                    <p class="Other-category">Competition</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">May, 2024</time>
-                  </div>
-
-                  <h3 class="h3 Other-item-title">TARUMT x FYP Day x IdeaPesta 2023</h3>
-
-                  <p class="Other-text">
-                    During TARUMT x FYP Day x IdeaPesta 2023, I participated in the final year project pitching event, gaining invaluable insights into project management, presentation skills, and innovative thinking. This experience not only enhanced my ability to communicate complex ideas effectively but also sharpened my strategic thinking in problem-solving. Engaging with diverse perspectives and feedback during the event broadened my understanding of project development and reinforced my commitment to continuous learning and improvement.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-            
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d508468.17755972076!2d100.03403409002756!3d5.3545999940572155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x304a9403095390dd%3A0x29c305a5f38f633f!2sPenang!5e0!3m2!1sen!2smy!4v1713625361928!5m2!1sen!2smy"
-              width="400" height="300" loading="lazy"></iframe>
-
-            
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <div class="button-container">
-              <button class="form-btn form-btn-left" id="resume-download-btn" >
-                <ion-icon name="document"></ion-icon>
-                <span>Get resume</span>
-              </button>
-            
-              <button class="form-btn form-btn-right" onclick="sendEmail(event)">
-                <ion-icon name="paper-plane"></ion-icon>
-                <span>Send Message</span>
-              </button>
-            </div>
-
-          </form>
-
-        </section>
-
-      </article>
-
     </div>
-
+  </header>
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-grid" id="about">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Software engineering portfolio</p>
+          <h1>Tan Tze Hong<span>.</span></h1>
+          <p class="hero-role">Software Engineer <span class="role-dot">·</span> .NET &amp; Automation</p>
+          <p class="hero-summary">Software engineer with experience in C#/.NET development, industrial automation and AI-based machine vision. Skilled in ASP.NET Core, REST APIs, SQL Server and PC–PLC integration, with hands-on experience building, testing and troubleshooting production systems.</p>
+          <div class="hero-actions"><a class="button primary" href="#projects">Explore projects <span aria-hidden="true">→</span></a><a class="button secondary" href="resume.html">View resume <span aria-hidden="true">↗</span></a></div>
+          <ul class="hero-focus" aria-label="Technical focus"><li>C# / .NET</li><li>Systems integration</li><li>Machine vision</li></ul>
+        </div>
+        <div class="portrait-card">
+          <div class="portrait-image"><img src="assets/Image_Personal/ProfilePicture.png" alt="Tan Tze Hong" fetchpriority="high"></div>
+          <div class="portrait-caption"><div><strong>Tan Tze Hong</strong><span>Software engineering graduate</span></div><span class="location-dot" title="Malaysia">MY</span></div>
+          <div class="portrait-links"><a href="https://github.com/Tzehong112002">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/tan-tze-hong-4328b3250/">LinkedIn <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-kicker">Career</p><h2>Work experience</h2></div><p>Practical experience across software development, automation and machine vision.</p></div>
+        <div class="experience-list"><article class="experience-card"><div class="experience-meta"><span class="time">Apr 2026 – Present</span><span class="current"><span aria-hidden="true"></span> Current</span><p class="focus">Machine vision &amp; inspection</p></div><div class="experience-body"><h3>Automation Engineer</h3><p class="company">Jabil Circuit Sdn. Bhd.</p><ul class="detail-list"><li>Configure automated inspection recipes in Handon Vision and Lingguang Vision.</li><li>Train and validate AI models using good and defective samples; evaluate false rejects and missed defects.</li><li>Tune camera, prism and lighting parameters across three machines.</li><li>Refine inspection masks, detection thresholds and defect size parameters.</li><li>Troubleshoot inconsistent image capture with PLC and QA teams; use Python for vision tasks.</li></ul></div></article>
+<article class="experience-card"><div class="experience-meta"><span class="time">Aug 2024 – Apr 2026</span><p class="focus">Software development &amp; system integration</p></div><div class="experience-body"><h3>Software Engineer</h3><p class="company">Greatech Technology Berhad</p><ul class="detail-list"><li>Developed C#/.NET applications with ASP.NET Core REST APIs, React and SQL Server for laboratory automation.</li><li>Implemented user management, role-based permissions, JWT authentication and application logging.</li><li>Built asynchronous C# workflows using OOP, state machines and multithreading.</li><li>Integrated PLC-controlled modules via TwinCAT ADS and developed xPlanar sample-routing workflows.</li><li>Developed HL7 v2/JSON conversion and validation APIs, FHIR endpoints and RabbitMQ messaging.</li><li>Developed WPF machine-control software and supported hardware integration, testing and troubleshooting.</li></ul></div></article>
+<article class="experience-card"><div class="experience-meta"><span class="time">Feb 2024 – Aug 2024</span><p class="focus">Application development &amp; databases</p></div><div class="experience-body"><h3>Software Engineer Intern</h3><p class="company">Hotayi Electronic (M) Sdn. Bhd.</p><ul class="detail-list"><li>Developed and maintained C#/.NET applications to support engineering requirements.</li><li>Worked with Microsoft SQL Server to manage application data, write queries and support database operations.</li><li>Used Git for source control and collaborated with project teams during development and testing.</li><li>Assisted in troubleshooting software issues and implementing functional improvements.</li></ul></div></article>
+<article class="experience-card"><div class="experience-meta"><span class="time">Oct 2021 – Jan 2022</span><p class="focus">Industrial control systems</p></div><div class="experience-body"><h3>PLC Programmer Intern</h3><p class="company">ATEC Technology Sdn. Bhd.</p><ul class="detail-list"><li>Programmed and documented industrial PLC logic for automation equipment.</li><li>Supported system communication, functional testing and troubleshooting.</li><li>Collaborated with engineers to implement control solutions and meet project requirements.</li></ul></div></article></div>
+      </div>
+    </section>
+    <section class="section soft-section" id="projects">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-kicker">Portfolio</p><h2>Selected projects</h2></div><p>Professional engineering work and academic software projects, highlighting the problems solved and technologies used.</p></div>
+        <div class="project-controls" aria-label="Filter projects"><div class="filter-group" role="group" aria-label="Project category"><button type="button" class="filter-button selected" data-filter="all" aria-pressed="true">All projects</button><button type="button" class="filter-button" data-filter="professional" aria-pressed="false">Professional</button><button type="button" class="filter-button" data-filter="academic" aria-pressed="false">Academic</button></div><span id="project-count" aria-live="polite">9 projects</span></div>
+        <div class="project-grid"><article class="project-card" data-project="professional">
+  <div class="project-visual blue" aria-label="Conceptual workflow: React interface, ASP.NET Core API, SQL Server / PLC modules"><div class="diagram-label">System overview</div><div class="diagram"><div class="diagram-node"><span>React interface</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>ASP.NET Core API</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>SQL Server / PLC modules</span></div></div></div>
+  <div class="project-content"><div class="project-meta"><span>Professional project</span><span>Full-stack application</span></div><h3>Laboratory Automation Control (LAC)</h3><p>Built an ASP.NET Core 8 and React application to monitor laboratory modules, generate reports, and manage users and permissions in SQL Server. Implemented JWT authentication and application logging.</p><ul class="tag-list"><li>C#</li><li>.NET 8</li><li>React</li><li>SQL Server</li><li>JWT</li></ul></div>
+</article>
+<article class="project-card" data-project="professional">
+  <div class="project-visual teal" aria-label="Conceptual workflow: Sample routing, Integration services, Automation modules"><div class="diagram-label">System overview</div><div class="diagram"><div class="diagram-node"><span>Sample routing</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>Integration services</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>Automation modules</span></div></div></div>
+  <div class="project-content"><div class="project-meta"><span>Professional project</span><span>System integration</span></div><h3>Automation Routing System (ARS)</h3><p>Developed routing workflows for sample-handling modules and PC–PLC communication. Built HL7 v2/JSON conversion and validation APIs, FHIR endpoints and RabbitMQ messaging integrations.</p><ul class="tag-list"><li>C#</li><li>HL7 v2</li><li>FHIR</li><li>RabbitMQ</li><li>TwinCAT ADS</li></ul></div>
+</article>
+<article class="project-card" data-project="professional">
+  <div class="project-visual violet" aria-label="Conceptual workflow: Image acquisition, AI inspection, Validation results"><div class="diagram-label">System overview</div><div class="diagram"><div class="diagram-node"><span>Image acquisition</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>AI inspection</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>Validation results</span></div></div></div>
+  <div class="project-content"><div class="project-meta"><span>Professional project</span><span>Machine vision</span></div><h3>AI Vision Inspection</h3><p>Trained and refined defect detection models, optimized camera and lighting parameters, and supported inspection validation for multiple automated machines.</p><ul class="tag-list"><li>AI model training</li><li>Machine vision</li><li>Python</li></ul></div>
+</article>
+<article class="project-card" data-project="professional">
+  <div class="project-visual blue" aria-label="Conceptual workflow: WPF application, Control logic, Sensors &amp; actuators"><div class="diagram-label">System overview</div><div class="diagram"><div class="diagram-node"><span>WPF application</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>Control logic</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>Sensors &amp; actuators</span></div></div></div>
+  <div class="project-content"><div class="project-meta"><span>Professional project</span><span>Desktop application</span></div><h3>IVD Machine Control</h3><p>Developed C# WPF control software integrated with SQL Server, Festo actuators and Advantech I/O.</p><ul class="tag-list"><li>C#</li><li>WPF</li><li>SQL Server</li><li>Industrial I/O</li></ul></div>
+</article>
+<article class="project-card" data-project="professional">
+  <div class="project-visual teal" aria-label="Conceptual workflow: Legacy VB6, C# migration, Windows 10"><div class="diagram-label">System overview</div><div class="diagram"><div class="diagram-node"><span>Legacy VB6</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>C# migration</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>Windows 10</span></div></div></div>
+  <div class="project-content"><div class="project-meta"><span>Professional project</span><span>Modernization</span></div><h3>Legacy System Migration</h3><p>Migrated a VB6 application to C# and adapted legacy Windows XP hardware and software for Windows 10.</p><ul class="tag-list"><li>VB6</li><li>C#</li><li>Windows 10</li><li>Hardware integration</li></ul></div>
+</article>
+<article class="project-card" data-project="professional">
+  <div class="project-visual violet" aria-label="Conceptual workflow: PLC sequence, HMI, Filling station"><div class="diagram-label">System overview</div><div class="diagram"><div class="diagram-node"><span>PLC sequence</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>HMI</span></div><span class="diagram-arrow" aria-hidden="true">↓</span><div class="diagram-node"><span>Filling station</span></div></div></div>
+  <div class="project-content"><div class="project-meta"><span>Professional project</span><span>Industrial automation</span></div><h3>Aseptic Filling Station</h3><p>Programmed Siemens PLC/HMI sequences and supported system commissioning using TIA Portal.</p><ul class="tag-list"><li>Siemens PLC</li><li>TIA Portal</li><li>HMI</li></ul></div>
+</article>
+<article class="project-card" data-project="academic">
+  <div class="project-photo"><img src="assets/Image_Personal/Project/FinalYearProject.png" alt="Lane detection and tracking final-year project" loading="lazy" decoding="async"></div>
+  <div class="project-content"><div class="project-meta"><span>Academic project</span><span>Computer vision</span></div><h3>Lane Detection and Tracking (FYP)</h3><p>Developed a real-time vision application using Python, OpenCV and CNN/YOLO-based detection.</p><ul class="tag-list"><li>Python</li><li>OpenCV</li><li>YOLO</li><li>CNN</li></ul></div>
+</article>
+<article class="project-card" data-project="academic">
+  <div class="project-photo"><img src="assets/Image_Personal/Project/Website.png" alt="Fundraising website interface" loading="lazy" decoding="async"></div>
+  <div class="project-content"><div class="project-meta"><span>Academic project</span><span>Web development</span></div><h3>Fundraising Web Application</h3><p>Built an ASP.NET web application with Oracle database integration.</p><ul class="tag-list"><li>C#</li><li>ASP.NET</li><li>Oracle</li><li>JavaScript</li></ul><a class="project-link" href="https://github.com/Tzehong112002/AssFundraisingSystem">View source on GitHub <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card" data-project="academic">
+  <div class="project-photo"><img src="assets/Image_Personal/Project/MobileApp.png" alt="Android fundraising application" loading="lazy" decoding="async"></div>
+  <div class="project-content"><div class="project-meta"><span>Academic project</span><span>Mobile development</span></div><h3>Android Mobile Application</h3><p>Developed a Kotlin application using Firebase.</p><ul class="tag-list"><li>Kotlin</li><li>Android</li><li>Firebase</li></ul><a class="project-link" href="https://github.com/Tzehong112002/MobileAssFundraisingApp">View source on GitHub <span aria-hidden="true">↗</span></a></div>
+</article></div>
+        <p class="privacy-note">Professional projects are represented by conceptual workflows. Employer source code, internal screenshots and customer details are not included.</p>
+      </div>
+    </section>
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-kicker">Technology</p><h2>Technical skills</h2></div><p>Tools and technologies used across development, engineering and academic projects.</p></div>
+        <div class="skills-grid"><article class="skill-card"><h3>Languages</h3><ul class="tag-list"><li>C#</li><li>Python</li><li>SQL</li><li>JavaScript</li><li>TypeScript</li><li>VB.NET</li><li>Java</li><li>C++</li></ul></article>
+<article class="skill-card"><h3>.NET &amp; Web</h3><ul class="tag-list"><li>.NET 6/8</li><li>ASP.NET Core MVC / Web API</li><li>WPF</li><li>React</li><li>Entity Framework Core</li><li>Dapper</li></ul></article>
+<article class="skill-card"><h3>Databases</h3><ul class="tag-list"><li>Microsoft SQL Server</li><li>PostgreSQL</li><li>MySQL</li><li>Oracle</li></ul></article>
+<article class="skill-card"><h3>Integration</h3><ul class="tag-list"><li>REST APIs</li><li>JWT</li><li>RabbitMQ</li><li>HL7 v2</li><li>FHIR</li><li>TCP/IP</li><li>Serial</li><li>Modbus</li><li>TwinCAT ADS</li></ul></article>
+<article class="skill-card"><h3>Machine Vision</h3><ul class="tag-list"><li>AI model training</li><li>OpenCV</li><li>YOLO / CNN</li><li>Handon Vision</li><li>Lingguang Vision</li></ul></article>
+<article class="skill-card"><h3>Automation</h3><ul class="tag-list"><li>PLC programming</li><li>State machines</li><li>Siemens TIA Portal</li><li>Hardware / software integration</li></ul></article>
+<article class="skill-card"><h3>Developer Tools</h3><ul class="tag-list"><li>Git / GitHub</li><li>Visual Studio</li><li>Postman</li><li>Swagger</li><li>Docker</li></ul></article></div>
+      </div>
+    </section>
+    <section class="section soft-section" id="education">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-kicker">Qualifications</p><h2>Education</h2></div></div>
+        <div class="education-grid"><article class="education-card"><p class="time">Jul 2022 – Jul 2024</p><h3>Bachelor of Computer Science (Honours) in Software Engineering</h3><p>Tunku Abdul Rahman University of Management and Technology</p><p class="cgpa">CGPA <strong>3.33 / 4.00</strong></p></article>
+<article class="education-card"><p class="time">Jun 2020 – Jun 2022</p><h3>Diploma in Information Technology</h3><p>Tunku Abdul Rahman University of Management and Technology</p><p class="cgpa">CGPA <strong>3.40 / 4.00</strong></p></article></div>
+      </div>
+    </section>
+    <section id="contact" class="contact-section">
+      <div class="container contact-panel"><div><p class="section-kicker">Contact</p><h2>Let's connect.</h2><p>For software engineering, automation and professional opportunities.</p></div><div class="contact-actions"><a class="button primary" href="mailto:tzehong112002@gmail.com">Send email <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://www.linkedin.com/in/tan-tze-hong-4328b3250/">LinkedIn <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/Tzehong112002">GitHub <span aria-hidden="true">↗</span></a></div></div>
+    </section>
   </main>
-
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  <footer class="site-footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Tan Tze Hong</span><a href="resume.html">Resume</a><a href="#top">Back to top ↑</a></div></footer>
 </body>
-
 </html>

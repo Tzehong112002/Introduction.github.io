@@ -1,21 +1,28 @@
-## Introduction
+# Tan Tze Hong — Portfolio
 
-Welcome to my portfolio website! I'm excited to share with you a glimpse into my professional journey and showcase the projects I've worked on. This website serves as an introduction to who I am, what I do, and the skills I bring to the table. Within this repository, you'll find my resume, detailing my education, work experience, and skills. Feel free to explore and [visit my website](https://tzehong.devs.li/) to learn more about me and my work. Let's connect and create something great together!
+Professional portfolio for Tan Tze Hong, Software Engineer | .NET & Automation.
 
----
+- [Live portfolio](https://tzehong.devs.li/)
+- [Printable resume](https://tzehong.devs.li/resume.html)
+- [GitHub profile](https://github.com/Tzehong112002)
+- [LinkedIn](https://www.linkedin.com/in/tan-tze-hong-4328b3250/)
 
-## Contact Me
+## About
 
-<div style="text-align:center;">
-  <img src="https://github.com/Tzehong112002/Introduction.github.io/assets/129952287/ab82f13d-03cc-4049-ae13-b3286fd56ae6" alt="Contact Me" style="width:50%; margin:auto;">
-</div>
+Software engineer with experience in C#/.NET development, industrial automation and AI-based machine vision. Skilled in ASP.NET Core, REST APIs, SQL Server and PC–PLC integration, with hands-on experience building, testing and troubleshooting production systems.
 
-You can contact me by sending an email to ( tzehong112002@gmail.com ) or accessing my resume using the button below. Please don't hesitate to reach out for any job applications, collaboration opportunities, or to discuss potential projects. I'm always open to new connections and excited to explore how we can work together to achieve our goals
+The portfolio covers professional experience, selected software and automation projects, technical skills, education, and contact information. Professional projects are described at a high level without including proprietary code or internal system details.
 
----
+## Website
 
-<div style="text-align:center;">
-  <img src="https://github.com/Tzehong112002/Introduction.github.io/assets/129952287/d665098f-57bb-4e7f-a673-eb624596414a" alt="About Me" style="width:50%; margin:auto;">
-</div>
+This is a static HTML, CSS and JavaScript site deployed with GitHub Pages. No build step or external framework is required.
 
-Welcome to my website! Here, you'll find an introduction about myself, detailing my experiences, education, portfolio, and other extracurricular activities. Feel free to explore and get to know me better. Don't hesitate to reach out if you have any questions or opportunities. Your feedback and tips are highly appreciated as I continue to improve and grow. Thank you for visiting!
+- `index.html` — portfolio
+- `resume.html` — print-friendly resume with A4 styling
+- `assets/css/portfolio.css` — responsive design
+- `assets/js/portfolio.js` — navigation and project filtering
+- `CNAME` — custom domain configuration
+
+To preview locally, serve the repository root using any static web server, or open `index.html` directly. To save the resume as a PDF, open `resume.html` and select **Print / Save PDF**.
+
+Existing project assets and legacy resume files are retained for continuity.
