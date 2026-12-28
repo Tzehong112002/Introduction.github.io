@@ -43,18 +43,33 @@
   const certTrack = document.querySelector('#certificate-track');
   const certPrev = document.querySelector('[data-cert-prev]');
   const certNext = document.querySelector('[data-cert-next]');
+  const certCount = document.querySelector('#certificate-count');
   if (certTrack && certPrev && certNext) {
+    const cards = Array.from(certTrack.querySelectorAll('.certificate-card'));
+    const getMetrics = () => {
+      const style = getComputedStyle(certTrack);
+      const visible = Math.min(cards.length, Number(style.getPropertyValue('--certificate-visible').trim()) || 3);
+      const gap = parseFloat(style.columnGap) || 0;
+      const step = cards[0] ? cards[0].getBoundingClientRect().width + gap : certTrack.clientWidth;
+      const maxIndex = Math.max(0, cards.length - visible);
+      const position = Math.max(0, Math.min(maxIndex, Math.round(certTrack.scrollLeft / (step || 1))));
+      return { visible, step, maxIndex, position };
+    };
     const updateCertControls = () => {
-      const limit = Math.max(0, certTrack.scrollWidth - certTrack.clientWidth);
-      certPrev.disabled = certTrack.scrollLeft <= 3;
-      certNext.disabled = certTrack.scrollLeft >= limit - 3;
+      const { visible, maxIndex, position } = getMetrics();
+      certPrev.disabled = position === 0;
+      certNext.disabled = position === maxIndex;
+      if (certCount) {
+        const label = (visible === 1 ? String(position + 1) : (position + 1) + '–' + Math.min(position + visible, cards.length)) + ' of ' + cards.length;
+        if (certCount.textContent !== label) certCount.textContent = label;
+      }
     };
     const moveCertificate = direction => {
-      const card = certTrack.querySelector('.certificate-card');
-      const gap = parseFloat(getComputedStyle(certTrack).columnGap) || 0;
-      const step = card ? card.getBoundingClientRect().width + gap : certTrack.clientWidth;
-      const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
-      certTrack.scrollBy({ left: direction * step, behavior: behavior === 'instant' ? 'auto' : behavior });
+      const { step, position, maxIndex } = getMetrics();
+      const index = Math.max(0, Math.min(maxIndex, position + direction));
+      const maxScroll = certTrack.scrollWidth - certTrack.clientWidth;
+      const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+      certTrack.scrollTo({ left: Math.min(maxScroll, index * step), behavior });
     };
     certPrev.addEventListener('click', () => moveCertificate(-1));
     certNext.addEventListener('click', () => moveCertificate(1));

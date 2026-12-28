@@ -194,18 +194,16 @@ img { display: block; max-width: 100%; }
 .certificate-arrow { display: grid; place-items:center; flex:none; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--ink); font-size: 22px; line-height:1; transition: background .15s, border-color .15s, color .15s; }
 .certificate-arrow:not(:disabled):hover { background: var(--navy); color: white; border-color: var(--navy); }
 .certificate-arrow:disabled { opacity: .38; cursor: default; }
-.certificate-track { min-width: 0; display: grid; grid-auto-flow: column; grid-auto-columns: clamp(235px, 27%, 310px); gap: 16px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-inline: contain; scroll-snap-type: x mandatory; scroll-padding-inline: 3px; scrollbar-width: thin; scrollbar-color: #b5c4d9 #eef2f7; padding: 5px 3px 14px; }
-.certificate-track::-webkit-scrollbar { height: 6px; }
-.certificate-track::-webkit-scrollbar-track { background: #eef2f7; border-radius: 8px; }
-.certificate-track::-webkit-scrollbar-thumb { background: #b5c4d9; border-radius: 8px; }
-.certificate-card { min-width: 0; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 13px; overflow: hidden; background: var(--surface); scroll-snap-align: start; box-shadow: 0 3px 10px rgba(19,38,72,.05); transition: border-color .2s ease, box-shadow .2s ease; }
+.certificate-track { --certificate-visible: 3; --certificate-gap: 16px; min-width: 0; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 32px) / 3); gap: var(--certificate-gap); overflow-x: auto; overflow-y: hidden; overscroll-behavior-inline: contain; scroll-snap-type: x mandatory; scroll-padding-inline: 0; scrollbar-width: none; padding: 5px 0 12px; }
+.certificate-track::-webkit-scrollbar { display: none; }
+.certificate-card { min-width: 0; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 13px; overflow: hidden; background: var(--surface); scroll-snap-align: start; scroll-snap-stop: always; box-shadow: 0 3px 10px rgba(19,38,72,.05); transition: border-color .2s ease, box-shadow .2s ease; }
 .certificate-card:hover { border-color: #8aaddf; box-shadow: 0 5px 17px rgba(19,38,72,.10); }
 .certificate-card:focus-visible { outline-offset: -3px; }
-.certificate-preview { height: 175px; padding: 12px; background: #f4f6fa; display: grid; place-items: center; overflow: hidden; border-bottom: 1px solid var(--line); }
+.certificate-preview { height: 185px; padding: 12px; background: #f4f6fa; display: grid; place-items: center; overflow: hidden; border-bottom: 1px solid var(--line); }
 .certificate-preview img { display: block; width: 100%; height: 100%; object-fit: contain; min-height: 0; }
 .certificate-info { display: flex; flex: 1; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 15px 16px; min-height: 78px; }
 .certificate-info h3 { font-size: 14px; line-height: 1.45; font-weight: 650; }
 .certificate-open { display: grid; place-items: center; flex: 0 0 26px; height: 26px; background: #edf3ff; color: var(--blue-dark); border-radius: 50%; font-size: 13px; }
 .certificate-card:hover .certificate-open { background: var(--blue-dark); color: white; }
-@media (max-width: 850px) { .certificate-heading { flex-direction: row; align-items: center; } .certificate-track { grid-auto-columns: clamp(224px, 44%, 300px); } }
-@media (max-width: 650px) { .certificate-track { grid-auto-columns: min(80%, 288px); gap: 12px; } .certificate-preview { height: 158px; } .certificate-count { display: none; } .certificate-arrow { width: 35px; height: 35px; font-size: 19px; } }
+@media (max-width: 850px) { .certificate-heading { flex-direction: row; align-items: center; } .certificate-track { --certificate-visible: 2; grid-auto-columns: calc((100% - 16px) / 2); } }
+@media (max-width: 650px) { .certificate-track { --certificate-visible: 1; --certificate-gap: 12px; grid-auto-columns: 100%; } .certificate-preview { height: 158px; } .certificate-count { font-size: 12px; margin-right: 0; } .certificate-arrow { width: 35px; height: 35px; font-size: 19px; } }
